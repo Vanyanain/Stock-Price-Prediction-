@@ -153,18 +153,7 @@ Input → LSTM(64, return_sequences=True) → Dropout(0.2) → BatchNorm
 | Test Split        | 10–40% of data held out for evaluation   |
 | Forecast Horizon  | 7–90 day future projection               |
 
----
 
-## ☁️ Deploy to Streamlit Cloud
-
-1. Push to a public GitHub repository
-2. Go to [share.streamlit.io](https://share.streamlit.io)
-3. Connect your repo, set `app.py` as the main file
-4. Click **Deploy**
-
-> Note: TensorFlow training on Streamlit Cloud free tier may be slow. Consider using a cached/pretrained model for production.
-
----
 
 ## 🔮 Future Improvements
 
@@ -179,12 +168,7 @@ Input → LSTM(64, return_sequences=True) → Dropout(0.2) → BatchNorm
 ---
 
 ## 👤 Author
-
+Vanya Nain
 Built as a full-stack ML + data engineering portfolio project.
 Ideal for data science portfolios, resume showcases, and learning LSTM time series forecasting.
 
----
-
-## 📄 License
-
-MIT License — free to use, modify, and distribute.
